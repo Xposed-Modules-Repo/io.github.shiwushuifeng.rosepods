@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/icon.png" width="112" alt="RosePods">
+</p>
+
 <h1 align="center">RosePods</h1>
 
 <p align="center">
@@ -9,6 +13,18 @@
   <img alt="LSPosed API 102" src="https://img.shields.io/badge/LSPosed-API%20102-3B5F94">
   <img alt="Android 12+" src="https://img.shields.io/badge/Android-12%2B%20HyperOS-3DDC84">
   <img alt="GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-blue">
+</p>
+
+---
+
+<p align="center">
+  <img src="images/main.png" width="230" alt="主页">
+  <img src="images/control.png" width="230" alt="设备控制">
+  <img src="images/volume.png" width="230" alt="音量面板">
+</p>
+
+<p align="center">
+  <sub>主页状态 · 设备控制小窗 · 音量面板降噪行</sub>
 </p>
 
 ---
@@ -30,6 +46,14 @@
   - 状态栏：点亮小米耳机图标 `wireless_headset`
   - 快捷磁贴：下拉通知栏一键切换降噪
 - **框架状态检测**：主页显示框架 API 版本与各进程加载情况
+
+<p align="center">
+  <img src="images/notification.png" width="620" alt="耳机通知">
+</p>
+
+<p align="center">
+  <sub>原生耳机通知：仓 / 左 / 右分三行，右侧标签随当前降噪模式更新</sub>
+</p>
 
 ## 作用域
 
